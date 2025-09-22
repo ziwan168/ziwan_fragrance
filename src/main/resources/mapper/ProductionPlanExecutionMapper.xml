@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fragrance.fragrancebackend.mapper.ProductionPlanExecutionMapper">
+
+    <resultMap id="BaseResultMap" type="com.fragrance.fragrancebackend.model.entity.ProductionPlanExecution">
+            <id property="id" column="id" />
+            <result property="lineName" column="line_name" />
+            <result property="productId" column="product_id" />
+            <result property="dateDt" column="date_dt" />
+            <result property="plannedOutput" column="planned_output" />
+            <result property="actualOutput" column="actual_output" />
+            <result property="downtimeMin" column="downtime_min" />
+            <result property="downtimeReason" column="downtime_reason" />
+            <result property="oee" column="oee" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,line_name,product_id,date_dt,planned_output,actual_output,
+        downtime_min,downtime_reason,oee
+    </sql>
+</mapper>

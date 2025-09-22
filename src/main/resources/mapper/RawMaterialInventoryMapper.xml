@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fragrance.fragrancebackend.mapper.RawMaterialInventoryMapper">
+
+    <resultMap id="BaseResultMap" type="com.fragrance.fragrancebackend.model.entity.RawMaterialInventory">
+            <id property="id" column="id" />
+            <result property="materialId" column="material_id" />
+            <result property="materialName" column="material_name" />
+            <result property="supplier" column="supplier" />
+            <result property="currentStock" column="current_stock" />
+            <result property="reorderLevel" column="reorder_level" />
+            <result property="unitCost" column="unit_cost" />
+            <result property="lastPurchaseDate" column="last_purchase_date" />
+            <result property="leadTimeDays" column="lead_time_days" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,material_id,material_name,supplier,current_stock,reorder_level,
+        unit_cost,last_purchase_date,lead_time_days
+    </sql>
+</mapper>

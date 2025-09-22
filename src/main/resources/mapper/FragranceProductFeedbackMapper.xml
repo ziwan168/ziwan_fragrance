@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fragrance.fragrancebackend.model.entity.FragranceProductFeedback">
+
+    <resultMap id="BaseResultMap" type="com.fragrance.fragrancebackend.model.entity.FragranceProductFeedback">
+            <id property="id" column="id" />
+            <result property="productId" column="product_id" />
+            <result property="productName" column="product_name" />
+            <result property="targetGender" column="target_gender" />
+            <result property="mainNotes" column="main_notes" />
+            <result property="avgRating" column="avg_rating" />
+            <result property="reviewCount" column="review_count" />
+            <result property="positiveKeywords" column="positive_keywords" />
+            <result property="negativeKeywords" column="negative_keywords" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,product_id,product_name,target_gender,main_notes,avg_rating,
+        review_count,positive_keywords,negative_keywords
+    </sql>
+</mapper>

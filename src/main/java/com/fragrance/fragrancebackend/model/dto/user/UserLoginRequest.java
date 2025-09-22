@@ -1,4 +1,4 @@
-package com.fragrance.fragrancebackend.model.dto;
+package com.fragrance.fragrancebackend.model.dto.user;
 
 import lombok.Data;
 

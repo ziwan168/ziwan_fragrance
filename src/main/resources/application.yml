@@ -49,7 +49,10 @@ knife4j:
     language: zh_cn
 
 
-
+logging:
+  level:
+    root: INFO
+    com.fragrance.fragrancebackend: INFO
 
 
 

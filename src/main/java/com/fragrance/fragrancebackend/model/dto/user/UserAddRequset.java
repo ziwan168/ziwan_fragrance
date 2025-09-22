@@ -1,4 +1,4 @@
-package com.fragrance.fragrancebackend.model.vo;
+package com.fragrance.fragrancebackend.model.dto.user;
 
 import lombok.Builder;
 import lombok.Data;
@@ -12,27 +12,12 @@ import java.util.Date;
  */
 @Data
 @Builder
-public class UserLoginVO implements Serializable {
+public class UserAddRequset implements Serializable {
     private static final long serialVersionUID = 6766203617953705508L;
-    /**
-     * id
-     */
-    private Long id;
-
     /**
      * 账号
      */
     private String userAccount;
-
-    /**
-     * 手机号
-     */
-    private String userPhone;
-
-    /**
-     * 密码
-     */
-    private String userPassword;
 
     /**
      * 用户昵称
@@ -53,22 +38,6 @@ public class UserLoginVO implements Serializable {
      * 用户角色：user/admin
      */
     private String userRole;
-
-    /**
-     * 编辑时间
-     */
-    private Date editTime;
-
-    /**
-     * 创建时间
-     */
-    private Date createTime;
-
-    /**
-     * 更新时间
-     */
-    private Date updateTime;
-
 
 
 }
