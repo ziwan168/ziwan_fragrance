@@ -6,11 +6,13 @@ import com.fragrance.fragrancebackend.model.vo.fragrance.MaterialScatterVO;
 import com.fragrance.fragrancebackend.service.RawMaterialCostAvailabilityService;
 import jakarta.annotation.Resource;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
-@RestController("/rawMaterial")
+@RestController
+@RequestMapping("/rawMaterial")
 public class RawMaterialController {
 
     @Resource

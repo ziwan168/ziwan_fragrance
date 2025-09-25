@@ -12,9 +12,9 @@ import java.util.Map;
 
 /**
 * @author brave
-* @description 针对表【raw_material_inventory(原料采购与库存水平数据)】的数据库操作Service实现
-* @createDate 2025-09-21 20:37:59
-*/
+* &#064;description  针对表【raw_material_inventory(原料采购与库存水平数据)】的数据库操作Service实现
+* &#064;createDate  2025-09-21 20:37:59
+ */
 @Service
 public class RawMaterialInventoryServiceImpl extends ServiceImpl<RawMaterialInventoryMapper, RawMaterialInventory>
     implements RawMaterialInventoryService{
