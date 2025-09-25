@@ -18,6 +18,10 @@ public class RawMaterialController {
     @Resource
     private RawMaterialCostAvailabilityService rawMaterialCostAvailabilityService;
 
+    /**
+     * 获取原料成本 availability 折线图数据
+     * @return
+     */
     @GetMapping("/material/scatter")
     public BaseResponse<List<MaterialScatterVO>> getScatterChartData() {
         List<MaterialScatterVO> result = rawMaterialCostAvailabilityService.getScatterData();

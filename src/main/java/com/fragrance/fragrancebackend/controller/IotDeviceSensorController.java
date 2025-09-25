@@ -18,6 +18,11 @@ public class IotDeviceSensorController {
     @Resource
     private IotDeviceSensorService iotDeviceSensorService;
 
+    /**
+     * 获取最新的传感器数据
+     *
+     * @return 最新的传感器数据
+     */
     @GetMapping("/latest-sensor-data")
     public BaseResponse<List<Map<String, Object>>> getLatestSensorData() {
         List<Map<String, Object>> result = iotDeviceSensorService.getLatestSensorData();

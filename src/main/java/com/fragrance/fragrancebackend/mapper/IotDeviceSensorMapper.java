@@ -36,7 +36,3 @@ public interface IotDeviceSensorMapper extends BaseMapper<IotDeviceSensor> {
     List<Map<String, Object>> getLatestSensorData();
 
 }
-
-
-
-
